@@ -1,90 +1,35 @@
-<ul class="m-0 p-0 list-style-none" data-filterable-for="wiki-pages-filter" data-filterable-type="substring" data-pjax="">
-        <li class="Box-row px-2 py-2">
-          <details class="details-reset" open="">
-  <summary>
-    <div class="d-flex flex-items-start">
-      <div class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button ">
-        <span role="status">
-  <span class="sr-only">Loading</span>
-  <svg hidden="hidden" style="box-sizing: content-box; color: var(--color-icon-primary);" width="16" height="16" viewBox="0 0 16 16" fill="none" data-view-component="true" class="js-wiki-sidebar-toc-spinner mr-0 v-align-text-bottom anim-rotate">
-    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-opacity="0.25" stroke-width="2" vector-effect="non-scaling-stroke"></circle>
-    <path d="M15 8a7.002 7.002 0 00-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
-</svg></span>
-
-        <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down js-wiki-sidebar-toc-toggle-chevron mr-0 js-wiki-sidebar-toc-toggle-chevron-open">
-    <path d="M4.427 7.427l3.396 3.396a.25.25 0 00.354 0l3.396-3.396A.25.25 0 0011.396 7H4.604a.25.25 0 00-.177.427z"></path>
-</svg>
-      </div>
-      <a class="flex-1 py-1 text-bold" href="/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki">Home</a>
-    </div>
-  </summary>
-
-      <ul class="list-style-none mx-4 px-1">
-      <li class="my-2" style="padding-left: 12px;">
-        <a class="Link--primary" data-hydro-click="{&quot;event_type&quot;:&quot;analytics.event&quot;,&quot;payload&quot;:{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null,&quot;originating_url&quot;:&quot;https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki&quot;,&quot;user_id&quot;:38409262}}" data-hydro-click-hmac="74fef8861b9612236ade0436fe4a4d2cad6c0fb7ec7e41aea2a3554908f987b7" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#getting-started">Getting Started</a>
-      </li>
-      <li class="my-2" style="padding-left: 24px;">
-        <a class="Link--primary" data-hydro-click="{&quot;event_type&quot;:&quot;analytics.event&quot;,&quot;payload&quot;:{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null,&quot;originating_url&quot;:&quot;https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki&quot;,&quot;user_id&quot;:38409262}}" data-hydro-click-hmac="74fef8861b9612236ade0436fe4a4d2cad6c0fb7ec7e41aea2a3554908f987b7" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#players">Players</a>
-      </li>
-      <li class="my-2" style="padding-left: 24px;">
-        <a class="Link--primary" data-hydro-click="{&quot;event_type&quot;:&quot;analytics.event&quot;,&quot;payload&quot;:{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null,&quot;originating_url&quot;:&quot;https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki&quot;,&quot;user_id&quot;:38409262}}" data-hydro-click-hmac="74fef8861b9612236ade0436fe4a4d2cad6c0fb7ec7e41aea2a3554908f987b7" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#play-testers">Play Testers</a>
-      </li>
-      <li class="my-2" style="padding-left: 24px;">
-        <a class="Link--primary" data-hydro-click="{&quot;event_type&quot;:&quot;analytics.event&quot;,&quot;payload&quot;:{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null,&quot;originating_url&quot;:&quot;https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki&quot;,&quot;user_id&quot;:38409262}}" data-hydro-click-hmac="74fef8861b9612236ade0436fe4a4d2cad6c0fb7ec7e41aea2a3554908f987b7" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#developers">Developers</a>
-      </li>
-  </ul>
-
-</details>
-
-        </li>
-        <li class="Box-row px-2 py-2">
-          <details class="details-reset">
-  <summary>
-    <div class="d-flex flex-items-start">
-      <div class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button ">
-        <span role="status">
-  <span class="sr-only">Loading</span>
-  <svg hidden="hidden" style="box-sizing: content-box; color: var(--color-icon-primary);" width="16" height="16" viewBox="0 0 16 16" fill="none" data-view-component="true" class="js-wiki-sidebar-toc-spinner mr-0 v-align-text-bottom anim-rotate">
-    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-opacity="0.25" stroke-width="2" vector-effect="non-scaling-stroke"></circle>
-    <path d="M15 8a7.002 7.002 0 00-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
-</svg></span>
-
-        <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down js-wiki-sidebar-toc-toggle-chevron  mr-0">
-    <path d="M4.427 7.427l3.396 3.396a.25.25 0 00.354 0l3.396-3.396A.25.25 0 0011.396 7H4.604a.25.25 0 00-.177.427z"></path>
-</svg>
-      </div>
-      <a class="flex-1 py-1 text-bold" href="/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki/Project-Workflow">Project Workflow</a>
-    </div>
-  </summary>
-
-    <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki/Project-Workflow/_toc">
-    </include-fragment>
-</details>
-
-        </li>
-        <li class="Box-row px-2 py-2">
-          <details class="details-reset">
-  <summary>
-    <div class="d-flex flex-items-start">
-      <div class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button ">
-        <span role="status">
-  <span class="sr-only">Loading</span>
-  <svg hidden="hidden" style="box-sizing: content-box; color: var(--color-icon-primary);" width="16" height="16" viewBox="0 0 16 16" fill="none" data-view-component="true" class="js-wiki-sidebar-toc-spinner mr-0 v-align-text-bottom anim-rotate">
-    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-opacity="0.25" stroke-width="2" vector-effect="non-scaling-stroke"></circle>
-    <path d="M15 8a7.002 7.002 0 00-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
-</svg></span>
-
-        <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down js-wiki-sidebar-toc-toggle-chevron  mr-0">
-    <path d="M4.427 7.427l3.396 3.396a.25.25 0 00.354 0l3.396-3.396A.25.25 0 0011.396 7H4.604a.25.25 0 00-.177.427z"></path>
-</svg>
-      </div>
-      <a class="flex-1 py-1 text-bold" href="/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki/Using-the-Surface-Design-Tools">Using the Surface Design Tools</a>
-    </div>
-  </summary>
-
-    <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki/Using-the-Surface-Design-Tools/_toc">
-    </include-fragment>
-</details>
-
-        </li>
-    </ul>
+> <details>
+> <summary><b><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki">Home</a></b></summary>
+>
+>> <details>
+>> <summary><b><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#getting-started">Getting Started</a></b></summary>
+>>
+>>> <i><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#players">Players</a></i><br>
+>>> <i><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#play-testers">Play Testers</a></i><br>
+>>> <i><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#developers">Developers</a></i>
+>>
+>> </details>
+>
+> </details>
+> <details>
+> <summary><b><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki">Home</a></b></summary>
+>
+>> <details>
+>> <summary><b><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#getting-started">Getting Started</a></b></summary>
+>>
+>>> <i><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#players">Players</a></i><br>
+>>> <i><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#play-testers">Play Testers</a></i><br>
+>>> <i><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#developers">Developers</a></i>
+>>
+>> </details>
+>>
+>> <details>
+>> <summary><b><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#getting-started">Getting Started</a></b></summary>
+>>
+>>> <i><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#players">Players</a></i><br>
+>>> <i><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#play-testers">Play Testers</a></i><br>
+>>> <i><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki#developers">Developers</a></i>
+>>
+>> </details>
+>
+> </details>
