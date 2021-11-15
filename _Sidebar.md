@@ -1,3 +1,6 @@
+<details open>
+<summary><b>Wiki Contents</b></summary>
+
 > <details>
 > <summary><b><a href="https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/wiki">Home</a></b></summary>
 >
@@ -33,3 +36,5 @@
 >> </details>
 >
 > </details>
+
+</details>
