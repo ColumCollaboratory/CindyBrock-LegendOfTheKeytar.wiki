@@ -1,4 +1,4 @@
-# What are the Surface Design Tools?
+# About
 The surface design tools consist of a handful of scripts that incorporate gizmos and meshes to assist designers in laying out actors and static colliders on the game's various 2D surfaces. It contains a solver that automatically orients surfaces and actors on the surface. These tools are meant to be used in conjunction with normal Unity transforms. The magenta preview mesh rendered to assist designers will not be visible at runtime.
 
 ## Surface Workflow
@@ -9,13 +9,13 @@ The following sections describe the general workflow for designing surfaces.
 2. Add a child under the grid world and attach a _surface_ behaviour (ie `Flat Surface`, `Cylinder Surface`)
 3. Inside the `Grid World` inspector set the root surface to the child surface
 
-[[/Using-the-Surface-Design-Tools/SurfacesGettingStarted.gif|Shows getting started instructions in Unity Editor]]
+[[/Developer Docs/Editor Tools/resources/SurfacesGettingStarted.gif|Shows getting started instructions in Unity Editor]]
 
 ### Adding and Editing Static Colliders on a Surface
 1. On a GameObject containing a surface behaviour, attach the additional `Static Block Layout` MonoBehaviour
 2. Inside the `Static Block Layout` inspector set the target surface to the surface behaviour
 
-[[/Using-the-Surface-Design-Tools/AddingStaticColliders.gif|Shows adding collider instructions in Unity Editor]]
+[[/Developer Docs/Editor Tools/resources/AddingStaticColliders.gif|Shows adding collider instructions in Unity Editor]]
 
 3. To edit the layout check Enable Editing in the `Static Block Layout` inspector
 4. In the scene view looking from the front side of the surface;
@@ -24,13 +24,13 @@ The following sections describe the general workflow for designing surfaces.
 5. Inversely, to clear tiles hold `LSHIFT` while performing the above operations
 6. After completing edits on the layout, uncheck Enable Editing in the `Static Block Layout` inspector
 
-[[/Using-the-Surface-Design-Tools/EditingStaticColliders.gif|Shows editing collider instructions in Unity Editor]]
+[[/Developer Docs/Editor Tools/resources/EditingStaticColliders.gif|Shows editing collider instructions in Unity Editor]]
 
 ### Editing Surface Dimensions
 1. When editing surface dimensions, **DO NOT** type the number directly in the field. Instead use `+` and `-` to modify the length. This minimizes the amount of static layout data that is lost on resize (Unity will process as you type by digit, making Unity briefly see a value such as '15' as '1')
 2. The surface changes can be viewed in the scene, and the parent `Grid World` will fix up issues causes by changed dimensions
 
-[[/Using-the-Surface-Design-Tools/EditingSurfaceDimensions.gif|Shows editing dimensions instructions in Unity Editor]]
+[[/Developer Docs/Editor Tools/resources/EditingSurfaceDimensions.gif|Shows editing dimensions instructions in Unity Editor]]
 
 ### Adding Surface Links
 1. Inside the inspector for a surface add a new Surface Link
@@ -48,4 +48,4 @@ The following sections describe the general workflow for designing surfaces.
    - Y Step: adds a shift between the two surface from the base along the y axis
 5. Adjust the seam angle so the other surface is facing in the desired direction
 
-[[/Using-the-Surface-Design-Tools/AddingSurfaceLinks.gif|Shows adding surface link instructions in Unity Editor]]
+[[/Developer Docs/Editor Tools/resources/AddingSurfaceLinks.gif|Shows adding surface link instructions in Unity Editor]]
