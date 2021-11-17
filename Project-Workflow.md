@@ -11,7 +11,6 @@ While playing current releases of the game, or working within the Editor, you ma
 
 ### 1 - Check Existing Issues
 Check the [issues tagged with "bug" tags](https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/issues?q=label%3A"bug+-+crash"%2C"bug+-+gameplay"%2C"bug+-+editor"). If the bug you've found already exists it may be more helpful to provide your additional info as a comment on this existing issue thread. You can click on the issue and add your comment, or if you believe your bug is new you can continue to create a new issue.
-[[/resources/CheckingExistingIssues.jpg|Shows checking issues in the issues tab]]
 
 ### 2 - Document the Issue
 [Create a new issue](https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/issues/new) with the following information;
@@ -32,5 +31,35 @@ to frequently check the issue.
 <br>`TODO - Image of Issue Comment Thread`<br><br>
 
 ## Requesting New/Updated Features
+The process for requesting new features is similar to requesting fixes. Request a feature when you come up with an idea that might be interesting to implement in the game. These threads can be used to brainstorm and don't necessarily have to represent concrete tasks at first.
+
+### 1 - Check Existing Requests
+Check the [issues tagged with "request" tags](https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/issues?q=label%3A"feature+request+-+editor"%2C"feature+request+-+game"). If the general idea already exists, feel free to discuss in the existing thread to further brainstorm the idea. Otherwise create a new thread;
+
+### 2 - Document the Idea
+[Create a new issue](https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/issues/new) with the following information;
+|    Field | Content                                                                        |
+|---------:|--------------------------------------------------------------------------------|
+|    Title | Briefly explain the idea/request                                               |
+|  Comment | Further explain the idea, use examples or pictures if helpful.                 |
+|   Labels | Add one of two labels `feature request - editor`, or `feature request - game`. |
+| Projects | Add `Cindy Brock & the Legend of the Keytar`.                                  |
+
+<br>`TODO - Image of Example Issue`<br><br>
+
+### 3 - Peer Review
+Once the idea is well formulated to discuss in a meeting move it to the *Pending Review* column on the project board. It will be reviewed at the next meeting. If the idea is plausible it will be converted into tasks; otherwise it will return to the *Open Tasks* column to be refined before being reconsidered.
 
 ## Completing Tasks
+[Open tasks on the project board](https://github.com/JSchoppe/CindyBrock-LegendOfTheKeytar/projects/1) are available for anyone that is able to complete them. You can discuss the task in the comment thread prior to assigning it if you are unclear and what exactly the task entails.
+
+### 1 - Self-Assign the Task
+Assigning yourself to the task lets others know that the task is taken and who to contact about the task.
+<br>`TODO - Image of Assigning Issue`<br><br>
+
+### 2 - Working on the Task
+The project board contains four columns; `Open Tasks`, `Assigned`, `In Progress`, and `Pending Review`. Once the task is assigned, move the issue to the *assigned* column. Only move the card to *in progress* while it is the task you are focusing on completing. You should only have one task in progress at any given time.
+<br>`TODO - Image of Columns`<br><br>
+
+### 3 - Peer Review
+Once the task is completed, move it to the *pending review* column. You can `@` the issue creator to get their feedback or to have them double check that the task is fully completed. These issues will be reviewed in the weekly meeting and closed if fully completed.
