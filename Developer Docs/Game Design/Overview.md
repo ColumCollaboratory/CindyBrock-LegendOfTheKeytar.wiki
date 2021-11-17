@@ -11,7 +11,7 @@ A 2.5D side-scrolling platformer, in the vein of New Super Mario Bros. Left and 
 
 ## Target Platforms
 |   Platform  |   |                             Challenges                             |
-|:-----------:|:-:|:------------------------------------------------------------------:|
+|:-----------:|:-:|:-------------------------------------------------------------------|
 |     Windows | ✓ |                                                                    |
 |         Mac | ✓ | Requires testing for platform specific bugs                        |
 |         Web | ✗ | Wwise does not support web builds; would require switching to fmod |
