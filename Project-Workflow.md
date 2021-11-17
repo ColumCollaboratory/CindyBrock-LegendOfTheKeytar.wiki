@@ -1,9 +1,7 @@
 ## Contributor Prerequisites
 To contribute to this workflow you must have [registered a GitHub account](https://github.com/signup). This allows you to comment on issues and allows others to `@` your username to request feedback on your contributions. You can request access to this repo by emailing the repo admin (jethro.schopppenhorst@gmail.com) your GitHub username or posting it in the group discord. This page explains the general workflow for requesting and completing tasks.
 ### Markdown Knowledge
-GitHub uses a markup formatting called Markdown. This is used for all text content, *including* comments. You can 
-<a href="https://www.markdownguide.org/basic-syntax/" target="_blank">read about all the markdown basics here</a>
-if you want to fully utilize it in your comments. While most of the Markdown features are not necessary for providing useful comments, it is important to know that you can:<br><br>
+GitHub uses a markup formatting called Markdown. This is used for all text content, *including* comments. You can [read about all the markdown basics here](https://www.markdownguide.org/basic-syntax/) if you want to fully utilize it in your comments. While most of the Markdown features are not necessary for providing useful comments, it is important to know that you can:<br><br>
 `CTRL + V` to paste images from the clipboard, this is useful for uploading screenshots to demonstrate an issue.<br><br>
 Use `<br>` to start a new line, and `<br><br>` to create a line gap between paragraphs.<br><br>
 Use `@` to request feedback from another user, this will send them an email.<br><br>
